@@ -1,0 +1,148 @@
+.left__menu {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  height: 700px;
+  overflow: hidden;
+  background-color: var(--backrounf--color--dop);
+  border-radius: var(--border--radios--dop);
+  border: var(--border--dop);
+  position: sticky;
+  top: 10%;
+}
+
+.menu__header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--color--osnovnoy);
+  position: relative;
+  padding: 20px 0;
+  margin: 0;
+}
+
+.menu__header::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 10%;
+  width: 80%;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--accent-color),
+    transparent
+  );
+}
+
+.menu__bibliotec {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  border-radius: var(--border--radios--dop);
+  overflow-y: auto;
+  overflow-x: hidden;
+  margin: 15px 10px;
+  padding: 0;
+  gap: 5px;
+}
+
+.menu__bibliotec::-webkit-scrollbar {
+  width: 6px;
+}
+
+.menu__bibliotec::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.menu__bibliotec::-webkit-scrollbar-thumb {
+  background: var(--accent-color);
+  border-radius: 10px;
+}
+
+.menu__bibliotec li {
+  display: flex;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+  height: 48px;
+  background-color: transparent;
+  color: var(--color--osnovnoy);
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.menu__bibliotec li a {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  padding: 12px 20px;
+  text-decoration: none;
+  color: inherit;
+  gap: 15px;
+}
+
+.menu__bibliotec li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 3px;
+  background: var(--accent-color);
+  transform: scaleY(0);
+  transition: transform 0.3s ease;
+}
+
+.menu__bibliotec li:hover {
+  background-color: var(--hover-color);
+  transform: translateX(5px);
+}
+
+.menu__bibliotec li:hover::before {
+  transform: scaleY(1);
+}
+
+.menu__bibliotec li:active {
+  background-color: var(--hover-color);
+  transform: translateX(5px) scale(0.98);
+}
+
+.menu__bibliotec li:active::before {
+  transform: scaleY(1);
+}
+
+/* Иконки для пунктов меню */
+.menu__bibliotec li::after {
+  content: "›";
+  position: absolute;
+  right: 20px;
+  color: var(--text-secondary);
+  font-size: 18px;
+  transition: transform 0.3s ease;
+}
+
+.menu__bibliotec li:hover::after {
+  transform: translateX(3px);
+  color: var(--accent-color);
+}
+
+/* Для активного пункта меню */
+.menu__bibliotec li.active {
+  background-color: var(--hover-color);
+  color: var(--accent-color);
+  font-weight: 600;
+}
+
+.menu__bibliotec li.active::before {
+  transform: scaleY(1);
+}

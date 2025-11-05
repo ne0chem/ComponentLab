@@ -1,0 +1,103 @@
+/*основной блок с кнопками для показа анимаций*/
+.animation {
+  margin-bottom: 50px;
+}
+/*большой блок карточек, по смыслу*/
+.test__content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+/*контейнер с разделением анимаций по типам*/
+.animation__test {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+/*выравнивание для карточек, где не четкое кол-во*/
+.content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/*карточки с описанием анимации*/
+.test {
+  border: var(--border--dop--dop);
+  border-radius: var(--border--radios--dop);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 500px;
+  width: 500px;
+}
+/*нижняя часть карточки*/
+.test__bot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+/*заголовки в карточках*/
+.test__title {
+  font-size: 20px;
+  font-weight: 700;
+  width: 400px;
+  text-align: center;
+  height: 50px;
+  display: block;
+}
+/*место с кодом в карточке*/
+.test__bot pre {
+  display: block;
+  background: var(--background--color-code);
+  color: var(--color--osnovnoy);
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 14px;
+  line-height: 30px; /* 50px height - 10px padding-top - 10px padding-bottom = 30px */
+  position: relative;
+  margin-top: -10px;
+  height: 50px;
+  text-align: center;
+}
+/*текст описания в карточке*/
+.test__subtitle {
+  margin-top: -10px;
+  font-size: 18px;
+  width: 400px;
+}
+/*заголовки между карточками*/
+.animation__title,
+.test__title__txt {
+  display: block;
+  text-align: center;
+}
+/*нижняя часть текста*/
+.final__title {
+  font-size: 30px;
+  text-align: center;
+}
+.final__subtitle {
+  font-size: 30px;
+  text-align: justify;
+}
+/*верхняя часть кода( позже)*/
+.text {
+  display: flex;
+  text-align: center;
+  align-items: center;
+}
+.text__title {
+  font-size: 20px;
+  font-style: italic;
+}
+.text__dowload {
+  font-size: 20px;
+  margin-left: 150px;
+  text-align: right;
+}
+.text a {
+  text-align: left;
+  margin-left: 220px;
+}

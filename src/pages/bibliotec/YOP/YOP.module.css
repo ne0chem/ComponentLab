@@ -1,0 +1,82 @@
+/* YOP.module.css */
+.container {
+  display: flex;
+  height: auto;
+  width: 100%;
+  gap: 40px;
+  position: relative;
+}
+
+.container__osn {
+  background-color: var(--backrounf--color--dop);
+  border: var(--border--dop);
+  border-radius: var(--border--radios--dop);
+  margin-top: -40px;
+  padding: 15px;
+}
+.section__odin {
+  display: flex;
+  flex-wrap: wrap;
+}
+.info {
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 20px;
+  width: 100%;
+}
+
+.title {
+  padding: 15px;
+  font-size: var(--text--size--h);
+  flex-shrink: 0;
+}
+
+.subTitle {
+  font-size: var(--text--size--p);
+  padding: 3px 25px;
+  flex: 1;
+  min-width: 300px;
+  font-style: italic;
+  color: var(--color--osnovnoy);
+}
+.text {
+  font-size: var(--text--size--podZag);
+  padding: 3px 25px;
+  flex: 1;
+  min-width: 300px;
+  color: black;
+}
+.string__title {
+  font-size: var(--text--size--p);
+  color: black;
+  font-style: italic;
+}
+.dop__info {
+  margin-top: 20px; /* ← отступ между блоками */
+  padding: 0 25px;
+}
+.text__dop {
+  font-size: var(--text--size--p);
+  color: var(--color--osnovnoy);
+}
+/* CSS модули */
+.codeBlock {
+  background-color: var(--background--color-code);
+  border: var(--border--dop);
+  border-radius: var(--border--radios--dop);
+  padding: 16px;
+  font-family: "Courier New", monospace;
+  font-size: 14px;
+  line-height: 1.4;
+  white-space: pre-wrap;
+  overflow-x: auto;
+  margin: 0;
+  font-size: 16px;
+}
+
+/* или с темной темой */
+.codeBlockDark {
+  background-color: #2d2d2d;
+  color: #f8f8f2;
+  border: 1px solid #444;
+}

@@ -1,13 +1,48 @@
+:root {
+  /* ОСНОВНЫЕ ЦВЕТА */
+  --background--grey: #141414; /* ЦВЕТ ФОНА ВСЕЙ СТРАНИЦЫ */
+  --backrounf--color--dop: #b48c5c; /* ЦВЕТ ФОНА ДОПОЛНИТЕЛЬНЫХ КОНТЕЙНЕРОВ */
+  --background--color-code: #edc865; /* ЦВЕТ ФОНА КОНТЕЙНЕРА С КОДОМ */
+
+  /* АКЦЕНТНЫЕ ЦВЕТА */
+  --accent-color: #570e07; /* ОСНОВНОЙ АКЦЕНТНЫЙ ЦВЕТ (ПОДЧЕРКИВАНИЕ, СКРОЛЛ) */
+  --text-secondary: #570e07; /* ЦВЕТ МЕЛКИХ ЭЛЕМЕНТОВ (СТРЕЛКИ, ИКОНКИ) */
+
+  /* ЦВЕТА ТЕКСТА */
+  --color--osnovnoy: #000000; /* ОСНОВНОЙ ЦВЕТ ТЕКСТА */
+  /* ЦВЕТ ЗАГОЛОВКОВ (H1, H2, H3...) - НЕ ОПРЕДЕЛЕН */
+
+  /*РАЗМЕР ТЕКСТА*/
+  --text--size--h: 40px; /* РАЗМЕР ТЕКСТА H1, H2, H3  И ТД. */
+  --text--size--p: 20px; /* РАЗМЕР ТЕКСТА P */
+  --text--size--podZag: 30px; /* РАЗМЕР ПОДЗАГОЛОВКА */
+  --text--size--ul: 20px; /* РАЗМЕР ТЕКСТА В СПИСКАХ */
+  --text-size--li: 16px; /* РАЗМЕР ТЕКСТА В ЭЛЕМЕНТАХ СПИСКА */
+
+  /* ЦВЕТА СОСТОЯНИЙ */
+  --hover-color: #edc865; /* ЦВЕТ ПРИ НАВЕДЕНИИ НА ЭЛЕМЕНТЫ */
+  --active-color: #570e07; /* ЦВЕТ ПРИ АКТИВАЦИИ/КЛИКЕ НА ЭЛЕМЕНТЫ */
+
+  /* СТИЛИ ОФОРМЛЕНИЯ */
+  --border--radios--dop: 30px; /* РАДИУС СКРУГЛЕНИЯ ДОПОЛНИТЕЛЬНЫХ ЭЛЕМЕНТОВ */
+  --border--dop: 4px solid #570e07; /* ГРАНИЦА ДОПОЛНИТЕЛЬНЫХ КОНТЕЙНЕРОВ */
+  --border--dop--dop: 2px solid #570e07; /* ГРАНИЦА КОНТЕЙНЕРОВ ПОМЕНЬШЕ */
+}
+
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--background--grey);
 }
 
 code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
     monospace;
+}
+.container {
+  display: flex;
+  justify-content: center;
+  max-width: 1400px;
+  width: 100%;
+  margin: 0 auto;
+  margin-top: 40px;
 }
